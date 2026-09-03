@@ -22,8 +22,4 @@ Applications
 Interactive learning and teaching
 Gesture-based human-computer interaction
 Digital art and creativity
-Computer vision research and experimentation
-
-GitHub Short Description (for the repository header):
-
-AirCanvas is a Python and OpenCV-based virtual drawing application that enables users to draw in the air using real-time hand gesture recognition through a webcam.
+Computer vision research and experimentation.
